@@ -1,0 +1,53 @@
+{
+ "place": "Community Library (fictional)",
+ "items": [
+  {
+   "name": "Step-free entrance",
+   "category": "entrance",
+   "status": "pass",
+   "severity": 5
+  },
+  {
+   "name": "Ramp slope and handrails",
+   "category": "entrance",
+   "status": "partial",
+   "severity": 5
+  },
+  {
+   "name": "Accessible toilet",
+   "category": "facilities",
+   "status": "fail",
+   "severity": 4
+  },
+  {
+   "name": "Tactile signage",
+   "category": "signage",
+   "status": "fail",
+   "severity": 3
+  },
+  {
+   "name": "Website colour contrast",
+   "category": "website",
+   "status": "partial",
+   "severity": 4
+  },
+  {
+   "name": "Keyboard navigation",
+   "category": "website",
+   "status": "pass",
+   "severity": 4
+  },
+  {
+   "name": "Hearing loop",
+   "category": "facilities",
+   "status": "na",
+   "severity": 3
+  },
+  {
+   "name": "Staff accessibility training",
+   "category": "people",
+   "status": "pass",
+   "severity": 2
+  }
+ ]
+}
